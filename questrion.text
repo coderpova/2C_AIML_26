@@ -13,8 +13,11 @@ Create a base class Employee containing id, name, and basicSalary. Initialize th
 Concepts Covered: Inheritance, extends, super(), Constructor, Method Overriding
 
 4. E-Commerce Product System
-Create a class Product with productId, productName, and price. Add an instance method getDiscountedPrice(discount) to calculate the final price. Create a static method compareProducts(p1, p2) that accepts two Product objects and displays the product having the higher price. Create a derived class Electronics having an additional property warranty. Override a suitable display method so that electronics-specific information is also displayed.
-Concepts Covered: Objects as Arguments, Static Method, Instance Method, Inheritance, Overriding
+Create a class Product with productId, productName, and price. Add an instance method
+getDiscountedPrice(discount) to calculate the final price. Create a static method compareProducts(p1, p2) 
+that accepts two Product objects and displays the product having the higher price. Create a derived class 
+Electronics having an additional property warranty. Override a suitable display method so that electronics-specific
+information is also displayed.Concepts Covered: Objects as Arguments, Static Method, Instance Method, Inheritance, Overriding
 
 5. Online Cab Booking System
 Create a base class Vehicle having vehicleNo, driverName, and distance. Provide a method calculateFare() in the base class. Create two derived classes Car and Bike. Override calculateFare() such that a car charges Rs. 15 per km while a bike charges Rs. 8 per km. Use constructors and super() appropriately. Also create a static method in Vehicle to display the common booking platform name. Create objects of Car and Bike and calculate their fares for different distances.
@@ -23,3 +26,13 @@ Concepts Covered: Inheritance, Constructor Chaining, Static Method, Method Overr
 6. Hospital Management System
 Create a base class Person with id, name, and age. Create a derived class Doctor containing specialization and consultationFee, and another derived class Patient containing disease and roomNo. Use constructors and super() for initialization. Define displayDetails() in Person and override it in both Doctor and Patient to display their specific information. Add a static member/method in Person to count and display the total number of persons created in the system. Create at least two doctors and two patients and display their details.
 Concepts Covered: Hierarchical Inheritance, Constructor, super(), Static Member, Instance Method, Method Overriding
+
+
+6. Create a custom EventEmitter using the events module.
+Perform the following operations:
+1. Create an event named studentPresent.
+2. Accept student name, roll number, and subject as input.
+3. When the event is triggered, display the student's attendance details.
+4. Create another event named studentAbsent.
+5. Display an appropriate absent notification.
+6. Create a third event named attendanceSummary to display the total number of present and absent students.
